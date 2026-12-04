@@ -1,0 +1,150 @@
+{
+  "samples": [
+    {
+      "id": "R02",
+      "file": "2018-03-28_st_adi_600s.pcap",
+      "url": "https://download.tsi.telecom-paristech.fr/gpac/tests/atsc_pcap/2018-03-28_st_adi_600s.pcap",
+      "bytes": 85134765,
+      "sha256": "62796743535d7a023508570bba2de1654dc90b83adc11c57b540fb33b6da5302",
+      "captureStatistics": {
+        "File name": "samples/2018-03-28_st_adi_600s.pcap",
+        "File encapsulation": "ether",
+        "Number of packets": "57958",
+        "File size (bytes)": "85134765",
+        "Capture duration (seconds)": "598.566928"
+      },
+      "truncatedFrameCount": 0,
+      "llsFound": true,
+      "llsPacketCount": 1165,
+      "sltPacketCount": 582,
+      "sltTables": [
+        {
+          "firstFrame": 136,
+          "captureTimeSeconds": 1.012181,
+          "groupId": 1,
+          "groupCount": 1,
+          "version": 0
+        }
+      ],
+      "services": [
+        {
+          "bsid": 14,
+          "serviceId": 5,
+          "major": 14,
+          "minor": 5,
+          "name": "at-adi",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 1,
+              "slsProtocol": "ROUTE",
+              "destinationIp": "239.255.14.5",
+              "destinationPort": 8000,
+              "sourceIp": "0.0.0.0"
+            }
+          ]
+        }
+      ],
+      "drm": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "firstFrameConfirmed": null
+    },
+    {
+      "id": "X01",
+      "file": "multiplex_atsc3.pcap",
+      "url": "https://download.tsi.telecom-paristech.fr/gpac/tests/atsc_pcap/multiplex_atsc3.pcap",
+      "bytes": 252558864,
+      "sha256": "dd60e0a41be66485c0aea555919adaf7e7bc82948c84a305167b83b5274f1da2",
+      "captureStatistics": {
+        "File name": "samples/multiplex_atsc3.pcap",
+        "File encapsulation": "ether",
+        "Number of packets": "165967",
+        "File size (bytes)": "252558864",
+        "Capture duration (seconds)": "119.646828"
+      },
+      "truncatedFrameCount": 0,
+      "llsFound": true,
+      "llsPacketCount": 480,
+      "sltPacketCount": 240,
+      "sltTables": [
+        {
+          "firstFrame": 102,
+          "captureTimeSeconds": 0.070598,
+          "groupId": 0,
+          "groupCount": 1,
+          "version": 8
+        }
+      ],
+      "services": [
+        {
+          "bsid": 50,
+          "serviceId": 4,
+          "major": 40,
+          "minor": 2,
+          "name": "mx_srv2",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 1,
+              "slsProtocol": "ROUTE",
+              "destinationIp": "239.255.56.235",
+              "destinationPort": 8002,
+              "sourceIp": "192.168.5.121"
+            }
+          ]
+        },
+        {
+          "bsid": 50,
+          "serviceId": 2,
+          "major": 40,
+          "minor": 1,
+          "name": "mx_srv1",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 1,
+              "slsProtocol": "ROUTE",
+              "destinationIp": "239.255.56.235",
+              "destinationPort": 8001,
+              "sourceIp": "192.168.5.121"
+            }
+          ]
+        },
+        {
+          "bsid": 50,
+          "serviceId": 6,
+          "major": 40,
+          "minor": 9,
+          "name": "mx_srv9",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 1,
+              "slsProtocol": "ROUTE",
+              "destinationIp": "239.255.56.10",
+              "destinationPort": 8000,
+              "sourceIp": "192.168.5.121"
+            }
+          ]
+        },
+        {
+          "bsid": 50,
+          "serviceId": 5,
+          "major": 40,
+          "minor": 3,
+          "name": "mx_srv3",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 1,
+              "slsProtocol": "ROUTE",
+              "destinationIp": "239.255.56.235",
+              "destinationPort": 8003,
+              "sourceIp": "192.168.5.121"
+            }
+          ]
+        }
+      ],
+      "drm": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "firstFrameConfirmed": null
+    }
+  ]
+}

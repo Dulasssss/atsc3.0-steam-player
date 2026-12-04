@@ -1,0 +1,13 @@
+/build/
+/third_party/
+/environment/
+/artifacts/
+/dist/
+/logs/*
+!/logs/poc01a/
+/logs/poc01a/*
+!/logs/poc01a/source-revisions.txt
+*.pcap
+*.pcapng
+*.cap
+*.partial.*

@@ -1,0 +1,102 @@
+{
+  "samples": [
+    {
+      "id": "R01",
+      "file": "T_ROUTE.pcap",
+      "url": "https://download.tsi.telecom-paristech.fr/gpac/tests/atsc_pcap/T_ROUTE.pcap",
+      "bytes": 100000493,
+      "sha256": "ca7f6cd260e35a5bd72c7869e116831d26edd98fb300051320fc6d3c0ecb8615",
+      "captureStatistics": {
+        "File name": "samples/T_ROUTE.pcap",
+        "File encapsulation": "ether",
+        "Number of packets": "65888",
+        "File size (bytes)": "100000493",
+        "Capture duration (seconds)": "137.263896"
+      },
+      "truncatedFrameCount": 0,
+      "llsFound": true,
+      "llsPacketCount": 548,
+      "sltPacketCount": 274,
+      "sltTables": [
+        {
+          "firstFrame": 131,
+          "captureTimeSeconds": 0.304315,
+          "groupId": 0,
+          "groupCount": 1,
+          "version": 14
+        }
+      ],
+      "services": [
+        {
+          "bsid": 1234,
+          "serviceId": 7,
+          "major": 17,
+          "minor": 4,
+          "name": "ateme",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 1,
+              "slsProtocol": "ROUTE",
+              "destinationIp": "239.255.1.4",
+              "destinationPort": 8000,
+              "sourceIp": "10.0.27.91"
+            }
+          ]
+        }
+      ],
+      "drm": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "firstFrameConfirmed": null
+    },
+    {
+      "id": "M01",
+      "file": "20180405_tr_mmt_60s.pcap",
+      "url": "https://download.tsi.telecom-paristech.fr/gpac/tests/atsc_pcap/mmt/20180405_tr_mmt_60s.pcap",
+      "bytes": 59647608,
+      "sha256": "35917b8bc5cee3498c3bd9da919186bc89b6962362f76d2074c0d31c74217350",
+      "captureStatistics": {
+        "File name": "samples/20180405_tr_mmt_60s.pcap",
+        "File encapsulation": "ether",
+        "Number of packets": "41793",
+        "File size (bytes)": "59647608",
+        "Capture duration (seconds)": "66.863197"
+      },
+      "truncatedFrameCount": 0,
+      "llsFound": true,
+      "llsPacketCount": 266,
+      "sltPacketCount": 133,
+      "sltTables": [
+        {
+          "firstFrame": 255,
+          "captureTimeSeconds": 0.410003,
+          "groupId": 0,
+          "groupCount": 1,
+          "version": 3
+        }
+      ],
+      "services": [
+        {
+          "bsid": 30,
+          "serviceId": 4,
+          "major": 18,
+          "minor": 1,
+          "name": "hevc",
+          "broadcastServiceSignaling": [
+            {
+              "slsProtocolValue": 2,
+              "slsProtocol": "MMT",
+              "destinationIp": "239.255.56.18",
+              "destinationPort": 8020,
+              "sourceIp": "192.168.128.156"
+            }
+          ]
+        }
+      ],
+      "drm": null,
+      "videoCodec": null,
+      "audioCodec": null,
+      "firstFrameConfirmed": null
+    }
+  ]
+}
